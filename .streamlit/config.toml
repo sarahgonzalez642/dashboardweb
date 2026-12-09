@@ -1,0 +1,11 @@
+[server]
+# Desactivado: la recarga automática provocaba KeyError: 'components'
+# al re-ejecutar mientras los módulos aún se estaban importando.
+runOnSave = false
+fileWatcherType = "none"
+
+[runner]
+fastReruns = true
+
+[browser]
+gatherUsageStats = false
